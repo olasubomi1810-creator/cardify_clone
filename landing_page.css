@@ -1073,6 +1073,39 @@ footer {
     }
 }
 
+@media (max-width: 1000px) {
+
+    .wrapper3{
+        flex-direction: column;
+        justify-content: flex-start;
+        align-items: center;
+        text-align: center;
+        padding: 50px 25px 0;
+        gap: 30px;
+        overflow: hidden;
+    }
+
+    .card-outside{
+        max-width: 100%;
+    }
+
+    .card-outside p{
+        max-width: 100%;
+    }
+
+    .outside-image{
+        position: static;
+        margin-top: 30px;
+        margin-bottom: -190px;
+    }
+
+    .outside-image img{
+        width: 260px;  
+        display: block;
+    }
+}
+
+
 /* ============================================================
    RESPONSIVE — 992px (nav collapse)
    ============================================================ */
